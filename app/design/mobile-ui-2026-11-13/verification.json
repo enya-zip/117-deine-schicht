@@ -1,0 +1,191 @@
+{
+  "testedAt": "2026-11-13T21:37:12.611Z",
+  "scope": "Local static game with actual Chromium touch events. Start-token response stubbed; no production write or new online leaderboard claim.",
+  "errors": [],
+  "layouts": [
+    {
+      "w": 390,
+      "h": 844,
+      "sw": 390,
+      "sh": 844,
+      "playRatio": 0.8056872037914692,
+      "controls": [
+        {
+          "w": 44,
+          "h": 44,
+          "overlaps": false
+        },
+        {
+          "w": 44,
+          "h": 44,
+          "overlaps": false
+        },
+        {
+          "w": 104,
+          "h": 104,
+          "overlaps": false
+        },
+        {
+          "w": 58,
+          "h": 44,
+          "overlaps": false
+        },
+        {
+          "w": 58,
+          "h": 44,
+          "overlaps": false
+        }
+      ]
+    },
+    {
+      "w": 320,
+      "h": 568,
+      "sw": 320,
+      "sh": 568,
+      "playRatio": 0.7394366197183099,
+      "controls": [
+        {
+          "w": 44,
+          "h": 44,
+          "overlaps": false
+        },
+        {
+          "w": 44,
+          "h": 44,
+          "overlaps": false
+        },
+        {
+          "w": 88,
+          "h": 88,
+          "overlaps": false
+        },
+        {
+          "w": 58,
+          "h": 44,
+          "overlaps": false
+        },
+        {
+          "w": 58,
+          "h": 44,
+          "overlaps": false
+        }
+      ]
+    },
+    {
+      "w": 430,
+      "h": 716,
+      "sw": 430,
+      "sh": 716,
+      "playRatio": 0.7773873952513967,
+      "controls": [
+        {
+          "w": 44,
+          "h": 44,
+          "overlaps": false
+        },
+        {
+          "w": 44,
+          "h": 44,
+          "overlaps": false
+        },
+        {
+          "w": 99.390625,
+          "h": 99.390625,
+          "overlaps": false
+        },
+        {
+          "w": 58,
+          "h": 44,
+          "overlaps": false
+        },
+        {
+          "w": 58,
+          "h": 44,
+          "overlaps": false
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "h": 640,
+      "sw": 390,
+      "sh": 640,
+      "playRatio": 0.76875,
+      "controls": [
+        {
+          "w": 44,
+          "h": 44,
+          "overlaps": false
+        },
+        {
+          "w": 44,
+          "h": 44,
+          "overlaps": false
+        },
+        {
+          "w": 88,
+          "h": 88,
+          "overlaps": false
+        },
+        {
+          "w": 58,
+          "h": 44,
+          "overlaps": false
+        },
+        {
+          "w": 58,
+          "h": 44,
+          "overlaps": false
+        }
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "viewport": "390x844",
+      "startMission": 0,
+      "status": "won",
+      "score": 3389,
+      "health": 100,
+      "solved": 3,
+      "time": 28483.333333333976
+    },
+    {
+      "viewport": "320x568",
+      "lang": "de",
+      "startMission": 0,
+      "status": "won",
+      "score": 3370,
+      "health": 100,
+      "solved": 3,
+      "time": 28016.666666667275
+    },
+    {
+      "viewport": "430x716",
+      "lang": "fr",
+      "startMission": 2,
+      "status": "won",
+      "score": 1630,
+      "health": 100,
+      "solved": 1,
+      "time": 9733.333333333338
+    }
+  ],
+  "checks": {
+    "fiveTouchLessons": true,
+    "helpAndPauseFreezeClock": true,
+    "collapsibleMapAndPausedFullMap": true,
+    "firstInputReplayFrames": 1709,
+    "restartAndMenu": true,
+    "speedAndRelease": {
+      "slow": 43.71,
+      "fast": 235,
+      "stopDistance": 24.544444444444537,
+      "stopWithinMs": 350
+    },
+    "turnAndTouchCancel": true,
+    "leavingJoystickStops": true,
+    "dynamicViewportResizeClearsInput": true,
+    "v2CareerIdentitySettingsMigration": true
+  }
+}

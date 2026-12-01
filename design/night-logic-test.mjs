@@ -1,0 +1,40 @@
+import assert from 'node:assert/strict';
+import {setup,applyAction,validateAction,isGameOver,viewFor} from '../app/src/logic.js';
+const pid='tester',tick={type:'tick',dt:1000/60,steer:0,throttle:0,heading:null,brake:false};
+let s=setup([pid]);const initial=JSON.stringify(s);
+assert.deepEqual(setup([pid]),s);assert.equal(validateAction(s,'other',{type:'start',mode:'shift',mission:0}).ok,false);
+assert.equal(validateAction(s,pid,{...tick}).ok,false);
+s=applyAction(s,pid,{type:'start',mode:'shift',mission:0});
+assert.equal(JSON.stringify(setup([pid])),initial);assert.equal(s.status,'playing');
+for(const bad of [{...tick,dt:1000},{...tick,dt:NaN},{...tick,heading:10},{...tick,throttle:2},{...tick,steer:Infinity},{type:'pick'}])assert.equal(validateAction(s,pid,bad).ok,false);
+const snapshot=JSON.stringify(s);
+const next=applyAction(s,pid,{...tick,throttle:1});assert.equal(JSON.stringify(s),snapshot);assert.notDeepEqual(s,next);
+for(let i=0;i<120;i++)s=applyAction(s,pid,{...tick,throttle:1});
+assert(s.car.x>400);assert(s.distance>200);assert(s.car.health>0);
+const vehicle={...s.car};for(let i=0;i<30;i++)s=applyAction(s,pid,{...tick,throttle:0,brake:true});assert(Math.abs(s.car.speed)<Math.abs(vehicle.speed)*.3);
+const b=s.world.buildings[0];s={...s,cooldown:0,car:{...s.car,x:b.x-16,y:b.y+30,a:0,speed:120,vx:120,vy:0}};const before=s.car.health;s=applyAction(s,pid,tick);assert(s.car.health<before);assert.equal(s.car.x,b.x-16);
+s=applyAction(s,pid,{type:'reset'});assert(s.resetCooldown>0);assert.equal(validateAction(s,pid,{type:'reset'}).ok,false);
+let run=applyAction(setup([pid]),pid,{type:'start',mode:'shift',mission:0});
+for(const p of [[560,2184],[984,2160],[984,1760]]){run={...run,car:{...run.car,x:p[0],y:p[1],speed:0,vx:0,vy:0}};run=applyAction(run,pid,tick);}
+assert.equal(run.mission,1);assert.equal(run.solved,1);
+run={...run,car:{...run.car,x:run.suspect.x,y:run.suspect.y}};
+for(let i=0;i<30;i++)run=applyAction(run,pid,tick);assert.equal(run.progress,0,'chase needs siren');
+run=applyAction(run,pid,{type:'siren'});
+for(let i=0;i<410&&run.mission===1;i++){run={...run,car:{...run.car,x:run.suspect.x,y:run.suspect.y,speed:0,vx:0,vy:0}};run=applyAction(run,pid,tick);}
+assert.equal(run.mission,2);assert.equal(run.solved,2);
+run={...run,car:{...run.car,x:1784,y:960,speed:60,vx:0,vy:0}};run=applyAction(run,pid,tick);assert.equal(run.progress,0,'must stop');
+run={...run,car:{...run.car,x:1784,y:960,speed:0,vx:0,vy:0}};
+for(let i=0;i<100;i++)run=applyAction(run,pid,tick);
+assert.equal(run.checkpoint,1);
+run={...run,car:{...run.car,x:2160,y:760,speed:0,vx:0,vy:0}};
+for(let i=0;i<100&&run.status==='playing';i++)run=applyAction(run,pid,tick);
+assert.equal(run.status,'won');assert.equal(run.solved,3);assert(isGameOver(run).over);assert(run.score>2000);
+assert.equal(viewFor(run,'wrong'),null);
+const lost=applyAction({...applyAction(setup([pid]),pid,{type:'start',mode:'shift',mission:0}),time:299990},pid,tick);assert.equal(lost.status,'lost');
+const free=applyAction({...applyAction(setup([pid]),pid,{type:'start',mode:'free',mission:0}),time:300001},pid,tick);assert.equal(free.status,'playing');
+const destroyed=applyAction({...free,car:{...free.car,health:0}},pid,tick);assert.equal(destroyed.status,'lost');
+const replay=actions=>actions.reduce((st,a)=>applyAction(st,pid,a),setup([pid]));
+const actions=[{type:'start',mode:'shift',mission:0},...Array.from({length:180},(_,i)=>({...tick,throttle:1,steer:i<120?0:-.4}))];
+assert.deepEqual(replay(actions),replay(actions));
+console.log(JSON.stringify({passed:true,tests:['determinism','hostile input','immutability','acceleration and braking','collision and recovery','patrol checkpoints','siren-dependent pursuit','stationary pickup and delivery','win','timeout','free mode','wrecked','player view'],fullShiftScore:run.score}));
+

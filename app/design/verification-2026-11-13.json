@@ -1,0 +1,46 @@
+{
+  "testedAt": "2026-11-13T13:29:43.079Z",
+  "errors": [],
+  "missing": [],
+  "trainingTouch": true,
+  "first": {
+    "status": "won",
+    "score": 3354,
+    "time": 32000.0000000009,
+    "mission": 2,
+    "health": 100,
+    "checkpoint": 1
+  },
+  "second": {
+    "status": "won",
+    "score": 1616,
+    "time": 11649.999999999935,
+    "mission": 2,
+    "health": 100,
+    "checkpoint": 1
+  },
+  "pauseFrozen": true,
+  "retrySaving": true,
+  "crossSessionBoard": true,
+  "prefs": {
+    "qa:night-lang": "\"fr\"",
+    "qa:night-sound": "false",
+    "qa:night-music": "false",
+    "qa:night-motion": "true"
+  },
+  "independentMusic": {
+    "music": true,
+    "sound": false,
+    "active": true
+  },
+  "bounds": {
+    "w": 320,
+    "sw": 320,
+    "h": 568,
+    "sh": 568
+  },
+  "normalBoard": {
+    "season": "117 Night Shift · 2026",
+    "records": []
+  }
+}

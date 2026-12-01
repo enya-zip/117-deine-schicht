@@ -1,0 +1,6 @@
+id,role,type,description,size/ratio,style line ref,source,reference_url
+night-cover,splash and menu background,image,Valais police VW with silver-white orange livery and police wordmark in alpine city,portrait 2:3,night-shift-v1,generate,https://files.bos-fahrzeuge.info/vehicles/photos/b/f/c/5/673122-large.jpg
+city,playable world,canvas,Authored oblique urban blocks with detailed rooftops roads traffic river and lighting,2720x2720,night-shift-v1,generate,
+cars,player and traffic,canvas,Readable police sedan and civilian vehicles with blue lights shadows and reflections,world units 48x24,night-shift-v1,generate,
+audio,engine siren and feedback,WebAudio,Authored responsive engine and siren with short mission chimes,procedural,night-shift-v1,generate,
+police-sprite,player and garage,image,Overhead Valais police vehicle with silver-white orange livery stars and police wordmark,1774x887,night-shift-v1,generate,https://files.bos-fahrzeuge.info/vehicles/photos/b/f/c/5/673122-large.jpg

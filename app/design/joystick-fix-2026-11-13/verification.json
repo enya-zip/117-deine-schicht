@@ -1,0 +1,196 @@
+{
+  "scope": "Local Chromium mobile emulation using CDP touch contacts; free drive, no API stub or production score writes",
+  "startedAt": "2026-11-13T22:30:07.740Z",
+  "viewports": [
+    {
+      "viewport": "320x568",
+      "directions": [
+        {
+          "angle": 0,
+          "slow": 0.148,
+          "outside": 1,
+          "back": 0.148
+        },
+        {
+          "angle": 0.7853981633974483,
+          "slow": 0.148,
+          "outside": 1,
+          "back": 0.148
+        },
+        {
+          "angle": 1.5707963267948966,
+          "slow": 0.148,
+          "outside": 1,
+          "back": 0.148
+        },
+        {
+          "angle": 2.356194490192345,
+          "slow": 0.148,
+          "outside": 1,
+          "back": 0.148
+        },
+        {
+          "angle": 3.141592653589793,
+          "slow": 0.148,
+          "outside": 1,
+          "back": 0.148
+        },
+        {
+          "angle": -2.356194490192345,
+          "slow": 0.148,
+          "outside": 1,
+          "back": 0.148
+        },
+        {
+          "angle": -1.5707963267948966,
+          "slow": 0.148,
+          "outside": 1,
+          "back": 0.148
+        },
+        {
+          "angle": -0.7853981633974483,
+          "slow": 0.148,
+          "outside": 1,
+          "back": 0.148
+        }
+      ],
+      "checks": {
+        "contactMustStartInsideJoystick": true,
+        "actualForwardMovement": true,
+        "secondFingerSiren": true,
+        "primaryTouchSirenTogglesOnce": true,
+        "touchCancel": true,
+        "pauseResume": true,
+        "viewportChangeKeepsContact": true,
+        "syntheticFocusLossClears": true
+      }
+    },
+    {
+      "viewport": "390x844",
+      "directions": [
+        {
+          "angle": 0,
+          "slow": 0.148,
+          "outside": 1,
+          "back": 0.148
+        },
+        {
+          "angle": 0.7853981633974483,
+          "slow": 0.148,
+          "outside": 1,
+          "back": 0.148
+        },
+        {
+          "angle": 1.5707963267948966,
+          "slow": 0.148,
+          "outside": 1,
+          "back": 0.148
+        },
+        {
+          "angle": 2.356194490192345,
+          "slow": 0.148,
+          "outside": 1,
+          "back": 0.148
+        },
+        {
+          "angle": 3.141592653589793,
+          "slow": 0.148,
+          "outside": 1,
+          "back": 0.148
+        },
+        {
+          "angle": -2.356194490192345,
+          "slow": 0.148,
+          "outside": 1,
+          "back": 0.148
+        },
+        {
+          "angle": -1.5707963267948966,
+          "slow": 0.148,
+          "outside": 1,
+          "back": 0.148
+        },
+        {
+          "angle": -0.7853981633974483,
+          "slow": 0.148,
+          "outside": 1,
+          "back": 0.148
+        }
+      ],
+      "checks": {
+        "contactMustStartInsideJoystick": true,
+        "actualForwardMovement": true,
+        "secondFingerSiren": true,
+        "primaryTouchSirenTogglesOnce": true,
+        "touchCancel": true,
+        "pauseResume": true,
+        "viewportChangeKeepsContact": true,
+        "syntheticFocusLossClears": true
+      }
+    },
+    {
+      "viewport": "430x932",
+      "directions": [
+        {
+          "angle": 0,
+          "slow": 0.148,
+          "outside": 1,
+          "back": 0.148
+        },
+        {
+          "angle": 0.7853981633974483,
+          "slow": 0.148,
+          "outside": 1,
+          "back": 0.148
+        },
+        {
+          "angle": 1.5707963267948966,
+          "slow": 0.148,
+          "outside": 1,
+          "back": 0.148
+        },
+        {
+          "angle": 2.356194490192345,
+          "slow": 0.148,
+          "outside": 1,
+          "back": 0.148
+        },
+        {
+          "angle": 3.141592653589793,
+          "slow": 0.148,
+          "outside": 1,
+          "back": 0.148
+        },
+        {
+          "angle": -2.356194490192345,
+          "slow": 0.148,
+          "outside": 1,
+          "back": 0.148
+        },
+        {
+          "angle": -1.5707963267948966,
+          "slow": 0.148,
+          "outside": 1,
+          "back": 0.148
+        },
+        {
+          "angle": -0.7853981633974483,
+          "slow": 0.148,
+          "outside": 1,
+          "back": 0.148
+        }
+      ],
+      "checks": {
+        "contactMustStartInsideJoystick": true,
+        "actualForwardMovement": true,
+        "secondFingerSiren": true,
+        "primaryTouchSirenTogglesOnce": true,
+        "touchCancel": true,
+        "pauseResume": true,
+        "viewportChangeKeepsContact": true,
+        "syntheticFocusLossClears": true
+      }
+    }
+  ],
+  "errors": []
+}

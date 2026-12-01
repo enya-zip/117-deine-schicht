@@ -1,0 +1,12 @@
+{
+  "scope": "Local Chromium mobile emulation using CDP touch contacts; free drive, no API stub or production score writes",
+  "startedAt": "2026-11-13T22:26:03.040Z",
+  "viewports": [
+    {
+      "viewport": "390x844",
+      "directions": [],
+      "checks": {}
+    }
+  ],
+  "errors": []
+}
