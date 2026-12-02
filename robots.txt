@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://117-deine-schicht.higgsfield.app/sitemap.xml
